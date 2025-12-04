@@ -2,10 +2,10 @@ import { CreateOrderUseCase } from '../create order/createOrderUseCase';
 import { CreateOrderRepository } from '../create order/createOrderRepository';
 import { Order } from '../Order';
 
-// Mock du repository
+
 class MockCreateOrderRepository implements CreateOrderRepository {
     save = jest.fn(async (order: Order) => {
-        // ici, on ne fait rien, juste mock
+
     });
 }
 
@@ -19,10 +19,10 @@ describe('CreateOrderUseCase', () => {
     });
 
     it('should throw an error if more than 5 products are provided', async () => {
-        const productIds = [1, 2, 3, 4, 5, 6]; // 6 produits
+        const productIds = [1, 2, 3, 4, 5, 6]; 
         const totalPrice = 100;
 
-        // On peut ajouter une logique dans le UseCase pour limiter à 5 produits
+
         await expect(createOrderUseCase.execute({ productIds, totalPrice }))
             .rejects
             .toThrow('Impossible de créer une commande avec plus de 5 produits');
