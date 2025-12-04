@@ -1,4 +1,4 @@
-import AppDataSource from '../../config/db.config';
+import AppDataSource from '../../../config/db.config';
 import { Order } from '../Order';
 import { CreateOrderRepository } from './createOrderrepository';
 

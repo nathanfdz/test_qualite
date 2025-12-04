@@ -1,6 +1,6 @@
-import { CreateOrderUseCase } from '../create order/createOrderUseCase';
-import { CreateOrderRepository } from '../create order/createOrderrepository';
-import { Order } from '../Order';
+import { CreateOrderUseCase } from '../createOrderUseCase';
+import { CreateOrderRepository } from '../createOrderrepository';
+import { Order } from '../../Order';
 
 
 class MockCreateOrderRepository implements CreateOrderRepository {
