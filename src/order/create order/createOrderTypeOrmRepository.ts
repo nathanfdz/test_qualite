@@ -1,6 +1,7 @@
-import AppDataSource from '../../src/config/db.config';
+import AppDataSource from '../../config/db.config';
 import { Order } from '../Order';
-import { CreateOrderRepository } from './createOrderRepository';
+import { CreateOrderRepository } from './createOrderrepository';
+
 
 export class CreateOrderTypeOrmRepository implements CreateOrderRepository {
     private readonly repository = AppDataSource.getRepository<Order>(Order);
